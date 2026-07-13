@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header class="header">
+<h1>🐍 Snake Arena</h1>
+<p>Eat Fruits • Avoid Poison • Survive Longer</p>
+</header>
+
+<section class="stats">
+<div class="card"><span class="label">Score</span><span id="score">0</span></div>
+<div class="card"><span class="label">Length</span><span id="length">3</span></div>
+<div class="card"><span class="label">Status</span><span id="status">Playing</span></div>
+</section>
+
+<div class="game-wrapper">
+<canvas id="gameCanvas"></canvas>
+<div id="gameOverModal" class="game-over hidden">
+<div class="modal-content">
+<h2>GAME OVER</h2>
+<p>Final Score: <span id="finalScore">0</span></p>
+<button id="modalRestartBtn">Restart Game</button>
+</div>
+</div>
+</div>
+
+<div class="controls">
+<button id="restartBtn">Restart</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:linear-gradient(135deg,#0f172a,#111827,#1e293b);color:#fff;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;padding:20px}
+.container{width:100%;max-width:900px;text-align:center}
+.header h1{font-size:2.4rem;margin-bottom:8px}
+.header p{margin-bottom:20px;color:#cbd5e1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:20px}
+.card{background:rgba(255,255,255,.08);padding:15px;border-radius:16px}
+.label{display:block;margin-bottom:8px;color:#cbd5e1}
+.game-wrapper{position:relative;display:flex;justify-content:center}
+#gameCanvas{background:#020f2e;border:3px solid #334155;border-radius:20px}
+.controls{margin-top:20px}
+button{padding:14px 28px;border:none;border-radius:999px;background:#2563eb;color:white;font-weight:bold;cursor:pointer}
+.game-over{position:absolute;inset:0;background:rgba(0,0,0,.8);display:flex;justify-content:center;align-items:center}
+.hidden{display:none}
+.modal-content{background:#111827;padding:30px;border-radius:20px}
+@media(max-width:600px){.stats{grid-template-columns:1fr}button{width:100%}}
